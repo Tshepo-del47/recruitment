@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LTG-GreenCycle - Recruitment &amp; Partner Application</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="topbar-inner">
+      <img class="mark" src="logo.svg" alt="LTG-GreenCycle logo">
+      <div class="brand">LTG-GreenCycle<small>Recruitment &amp; Partner Application</small></div>
+    </div>
+  </div>
+
+  <div class="hero-band" id="top">
+    <div class="hero-inner">
+      <span class="eyebrow">Join the network</span>
+      <h1>Recruitment &amp; Partner Application</h1>
+      <p>Apply as a <span class="tagline">Field Agent</span>, <span class="tagline">Reseller</span> or <span class="tagline">Green Professional</span> - takes about 5 minutes.</p>
+      <div class="progress" id="progress" aria-label="Application progress"></div>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <form id="recruitForm" novalidate>
+      <section class="card" data-section>
+        <div class="card-head"><div class="badge">A</div><div><h2>Applicant type</h2><p>Select the role you're applying for</p></div></div>
+        <div class="field">
+          <label class="q">I'm applying as<span class="req">*</span></label>
+          <div class="pills" id="applicantType">
+            <label class="pill"><input type="radio" name="applicantType" value="Field Agent" required><span>Field Agent</span></label>
+            <label class="pill"><input type="radio" name="applicantType" value="Reseller"><span>Reseller</span></label>
+            <label class="pill"><input type="radio" name="applicantType" value="Green Professional"><span>Green Professional</span></label>
+          </div>
+        </div>
+      </section>
+
+      <section class="card" data-section>
+        <div class="card-head"><div class="badge">B</div><div><h2>Personal details</h2><p>How we'll identify and reach you</p></div></div>
+        <div class="row2">
+          <div class="field"><label class="q">Full name &amp; surname<span class="req">*</span></label><input type="text" name="fullName" aria-label="Full name and surname" required></div>
+          <div class="field"><label class="q">ID number<span class="req">*</span></label><input type="text" name="idNumber" aria-label="ID number" required></div>
+        </div>
+        <div class="row2">
+          <div class="field"><label class="q">Date of birth</label><input type="date" name="dob" aria-label="Date of birth"></div>
+          <div class="field"><label class="q">Gender</label><select name="gender" aria-label="Gender"><option value="">Prefer not to say</option><option>Female</option><option>Male</option><option>Non-binary</option><option>Other</option></select></div>
+        </div>
+        <div class="row2">
+          <div class="field"><label class="q">Cellphone number<span class="req">*</span></label><input type="tel" name="cell" aria-label="Cellphone number" required></div>
+          <div class="field"><label class="q">Email address<span class="req">*</span></label><input type="email" name="email" aria-label="Email address" required></div>
+        </div>
+        <div class="row2">
+          <div class="field"><label class="q">Physical address<span class="req">*</span></label><input type="text" name="address" aria-label="Physical address" required></div>
+          <div class="field"><label class="q">Suburb / township</label><input type="text" name="suburb" aria-label="Suburb or township"></div>
+        </div>
+        <div class="row2">
+          <div class="field"><label class="q">City / town<span class="req">*</span></label><input type="text" name="city" aria-label="City or town" required></div>
+          <div class="field"><label class="q">Province<span class="req">*</span></label><select name="province" aria-label="Province" required><option value="">Select province</option><option>Gauteng</option><option>Western Cape</option><option>KwaZulu-Natal</option><option>Eastern Cape</option><option>Free State</option><option>Limpopo</option><option>Mpumalanga</option><option>North West</option><option>Northern Cape</option></select></div>
+        </div>
+      </section>
+
+      <section class="card" data-section id="section-c" hidden>
+        <div class="card-head"><div class="badge">C</div><div><h2>Green professional details</h2><p>Only for Green Professional applicants</p></div></div>
+        <div class="field"><label class="q">Field of expertise<span class="req">*</span></label><div class="pills">
+          <label class="pill"><input type="radio" name="field" value="Data Science / Informatics"><span>Data Science / Informatics</span></label>
+          <label class="pill"><input type="radio" name="field" value="GIS"><span>GIS (Geographic Information Systems)</span></label>
+          <label class="pill"><input type="radio" name="field" value="Environmental Management"><span>Environmental Management</span></label>
+          <label class="pill"><input type="radio" name="field" value="Other"><span>Other</span></label>
+        </div></div>
+        <div class="field" id="fieldOtherWrap" hidden><label class="q">Please specify your field</label><input type="text" name="fieldOther"></div>
+        <div class="field"><label class="q">Current status<span class="req">*</span></label><div class="pills"><label class="pill"><input type="radio" name="status" value="Student"><span>Student</span></label><label class="pill"><input type="radio" name="status" value="Professional"><span>Professional</span></label></div></div>
+        <div class="subpanel" id="studentPanel"><h3>Student details</h3><div class="row2"><div class="field"><label class="q">Institution name</label><input type="text" name="studyInstitution"></div><div class="field"><label class="q">Qualification currently studying</label><input type="text" name="studyQualification"></div></div><div class="row2"><div class="field"><label class="q">Year of study</label><select name="yearOfStudy"><option value="">Select</option><option>1st year</option><option>2nd year</option><option>3rd year</option><option>4th year</option><option>Postgraduate</option></select></div><div class="field"><label class="q">Expected completion date</label><input type="date" name="expectedCompletion"></div></div></div>
+        <div class="subpanel" id="professionalPanel"><h3>Professional details</h3><div class="row2"><div class="field"><label class="q">Highest qualification obtained</label><input type="text" name="highestQualification"></div><div class="field"><label class="q">Institution</label><input type="text" name="profInstitution"></div></div><div class="row2"><div class="field"><label class="q">Years of relevant experience</label><input type="number" min="0" name="yearsExperience"></div><div class="field"><label class="q">Current employer / self-employed</label><input type="text" name="currentEmployer"></div></div><div class="field"><label class="q">Professional body registration and number, if any</label><input type="text" name="professionalBody"></div></div>
+      </section>
+
+      <section class="card" data-section id="section-d" hidden>
+        <div class="card-head"><div class="badge">D</div><div><h2>Field agent / reseller details</h2><p>Only for Field Agent and Reseller applicants</p></div></div>
+        <div class="row2"><div class="field"><label class="q">Do you have your own transport?</label><div class="pills"><label class="pill"><input type="radio" name="ownTransport" value="Yes"><span>Yes</span></label><label class="pill"><input type="radio" name="ownTransport" value="No"><span>No</span></label></div></div><div class="field"><label class="q">If yes, type of transport</label><input type="text" name="transportType"></div></div>
+        <div class="field"><label class="q">Do you have a smartphone / laptop with internet access?</label><div class="pills"><label class="pill"><input type="radio" name="hasDevice" value="Yes"><span>Yes</span></label><label class="pill"><input type="radio" name="hasDevice" value="No"><span>No</span></label></div></div>
+        <div class="field"><label class="q">Area(s) / region willing to operate in</label><input type="text" name="operatingArea"></div>
+        <div class="field"><label class="q">Availability</label><div class="pills"><label class="pill"><input type="checkbox" name="availability" value="Full-time"><span>Full-time</span></label><label class="pill"><input type="checkbox" name="availability" value="Part-time"><span>Part-time</span></label><label class="pill"><input type="checkbox" name="availability" value="Weekends"><span>Weekends</span></label><label class="pill"><input type="checkbox" name="availability" value="Flexible"><span>Flexible</span></label></div></div>
+        <div class="field"><label class="q">Previous sales, community outreach or recycling-related experience</label><textarea name="agentExperience"></textarea></div>
+      </section>
+
+      <section class="card" data-section><div class="card-head"><div class="badge">E</div><div><h2>Experience &amp; motivation</h2></div></div><div class="field"><label class="q">Relevant work / volunteer experience</label><textarea name="relevantExperience"></textarea></div><div class="field"><label class="q">Why would you like to join LTG-GreenCycle?<span class="req">*</span></label><textarea name="motivation" required></textarea></div></section>
+
+      <section class="card" data-section><div class="card-head"><div class="badge">F</div><div><h2>References</h2><p>Two contactable references</p></div></div><div class="refs-table"><div class="ref-row"><span>Reference 1</span><input type="text" placeholder="Name" name="ref1Name"><input type="text" placeholder="Relationship" name="ref1Relationship"><input type="tel" placeholder="Contact number" name="ref1Contact"></div><div class="ref-row"><span>Reference 2</span><input type="text" placeholder="Name" name="ref2Name"><input type="text" placeholder="Relationship" name="ref2Relationship"><input type="tel" placeholder="Contact number" name="ref2Contact"></div></div></section>
+
+      <section class="card" data-section><div class="card-head"><div class="badge">G</div><div><h2>Supporting documents</h2><p>Please email these to <a href="mailto:info@ltg-greencycle.co.za">info@ltg-greencycle.co.za</a> quoting your reference number after you submit</p></div></div><ul class="doclist"><li>CV / resume</li><li>Certified copy of ID</li><li>Proof of residential address</li><li>Qualification certificates / proof of professional registration</li><li>Proof of banking details (Field Agents &amp; Resellers)</li></ul></section>
+
+      <section class="card" data-section><div class="card-head"><div class="badge">H</div><div><h2>Declaration</h2></div></div><div class="declaration">I declare that the information provided in this form is true and correct to the best of my knowledge, and I consent to LTG-GreenCycle verifying this information as part of the application process.</div><div class="row2 declaration-fields"><div class="field"><label class="q">Full name (as signature)<span class="req">*</span></label><input type="text" name="signature" required></div><div class="field"><label class="q">Date<span class="req">*</span></label><input type="date" name="signDate" required></div></div><div class="check-row"><input type="checkbox" id="agree" name="agree" required><label for="agree">I confirm the above declaration<span class="req">*</span></label></div></section>
+
+      <div class="submit-bar"><button class="submit" type="submit" id="submitBtn">Submit application</button><span class="form-msg" id="formMsg" role="status"></span></div>
+    </form>
+
+    <div class="success" id="successPanel" hidden><div class="ring"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h2>Application received</h2><p>Thanks for applying to LTG-GreenCycle. Our team will review your application and be in touch. Don't forget to email your supporting documents.</p><div class="refno" id="refNumber"></div></div>
+  </main>
+
+  <footer>LTG-GreenCycle · 136, 2nd Street, Randjespark, Midrand 1689 · info@ltg-greencycle.co.za · 065 679 1081 · Reg: 2026/248510/08</footer>
+  <script src="script.js"></script>
+</body>
+</html>

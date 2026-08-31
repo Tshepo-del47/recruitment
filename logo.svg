@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title">
+  <title id="title">LTG-GreenCycle logo</title>
+  <defs>
+    <linearGradient id="green" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#159447"/><stop offset="1" stop-color="#62b72f"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#f18400"/><stop offset="1" stop-color="#ffc000"/></linearGradient>
+  </defs>
+  <rect width="160" height="160" fill="#fff"/>
+  <circle cx="75" cy="76" r="57" fill="none" stroke="url(#gold)" stroke-width="8" stroke-dasharray="245 115" stroke-linecap="round" transform="rotate(-34 75 76)"/>
+  <path d="M27 111c20 30 66 31 91-1 7-9 13-19 14-31-8 17-19 26-31 30-13 5-26 3-38-2-12-5-24-6-36 4Z" fill="url(#green)"/>
+  <path d="M75 67 43 112M75 67l38 27M43 112l70-18" fill="none" stroke="url(#gold)" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="75" cy="67" r="11" fill="url(#gold)"/><circle cx="43" cy="112" r="11" fill="url(#green)"/><circle cx="113" cy="94" r="11" fill="url(#gold)"/>
+  <path d="M58 81a21 21 0 0 1 31-5l-5 3 14 3-5-13-4 5a29 29 0 0 0-42 7Z" fill="#119447"/>
+  <path d="M104 43c7-13 19-18 30-18-3 13-10 24-25 29l-8-2Z" fill="url(#gold)"/>
+  <path d="M101 55c11-4 20-3 28 2-8 9-19 11-29 5Z" fill="url(#green)"/>
+</svg>
