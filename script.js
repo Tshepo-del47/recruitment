@@ -53,7 +53,7 @@ function collectData(formElement) {
   return data;
 }
 
-const GOOGLE_SHEET_ENDPOINT = 'https://script.google.com/macros/s/AKfycbymfKQL4n9vU3OGKRKwU--T0kNwNb2UPE1_3HLYyMEE9qYRmQtsVG3uKO5-4VVive43/exec';
+const GOOGLE_SHEET_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxyEtKEwJ0tMEV8_f_28qFkLnoyXVfl7gtwmFI_Reqmy3nyPsEHFq6aJbVhUPQPYSBp/exec';
 
 form.addEventListener('submit', async (event) => {
   event.preventDefault();
@@ -94,3 +94,4 @@ form.addEventListener('submit', async (event) => {
     button.disabled = false;
   }
 });
+
