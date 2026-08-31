@@ -53,7 +53,7 @@ function collectData(formElement) {
   return data;
 }
 
-const GOOGLE_SHEET_ENDPOINT = 'PASTE_YOUR_WEB_APP_URL_HERE';
+const GOOGLE_SHEET_ENDPOINT = 'https://script.google.com/macros/s/AKfycbymfKQL4n9vU3OGKRKwU--T0kNwNb2UPE1_3HLYyMEE9qYRmQtsVG3uKO5-4VVive43/exec';
 
 form.addEventListener('submit', async (event) => {
   event.preventDefault();
